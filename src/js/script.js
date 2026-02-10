@@ -80,6 +80,22 @@ if (searchBrn) {
       screen1.style.display = "none";
 
       secondPage.style.display = "block";
+    } else if (studentId.value == 4) {
+      studentName.innerText = `Student Name is : ${students[3].name}`;
+      studentRoll.innerText = `Student Roll is : ${students[3].roll}`;
+      studentAge.innerText = `Student Age is : ${students[3].age}`;
+
+      screen1.style.display = "none";
+
+      secondPage.style.display = "block";
+    } else if (studentId.value == 5) {
+      studentName.innerText = `Student Name is : ${students[4].name}`;
+      studentRoll.innerText = `Student Roll is : ${students[4].roll}`;
+      studentAge.innerText = `Student Age is : ${students[4].age}`;
+
+      screen1.style.display = "none";
+
+      secondPage.style.display = "block";
       
     } else {
       console.log("enter valid input");
